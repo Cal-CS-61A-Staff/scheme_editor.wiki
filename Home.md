@@ -3,7 +3,7 @@ Welcome to the scheme_interpreter_personal wiki!
 ### User Guide
 * [[Starting the editor|Starting-the-Editor]]
 * [[Running programs|Running-Programs]]
-* Environment diagrams
+* [[Environment diagrams|Environment-Diagrams]]
 * Debugging programs
 * Auto-formatting
 * Running OKPy tests
