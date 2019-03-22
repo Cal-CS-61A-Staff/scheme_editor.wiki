@@ -1,4 +1,4 @@
-The following is an image of a typical session in the editor:
+The following is an image of a typical session in the editor ([[full size|https://user-images.githubusercontent.com/18374604/54813780-8a6a6f00-4c4b-11e9-851a-17da50dd236a.png]]):
 ![image](https://user-images.githubusercontent.com/18374604/54813780-8a6a6f00-4c4b-11e9-851a-17da50dd236a.png)
 
 ### Windows and Tabs
