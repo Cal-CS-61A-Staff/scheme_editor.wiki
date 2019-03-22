@@ -8,10 +8,10 @@ The environment diagram toolbar has a number of buttons - from left to right, th
  - Step forward to the time when the last variable is assigned in the current frame.
  - Step back to the first variable assignment in the current execution trace.
  - Step forward to the last variable assignment in the current execution trace.
- - Toggle box and pointer visualizations.
+ - Toggle visualization modes.
 
-### Box and Pointer Diagrams
-Environment diagrams can be displayed in two modes: inline, and box-and-pointer. A new environment diagram defaults to inline mode, but the box-and-pointer toggle button in the toolbar can be used to switch between the two modes.
+### Visualization Modes
+Environment diagrams can be displayed in two modes: inline, and box-and-pointer. A new environment diagram defaults to inline mode, but the toggle button in the toolbar can be used to switch between the two modes.
 
 The inline mode displays the reprstring of each object adjacent to its binding in its frame. This way is similar to how most real debuggers work, due to its additional clarity in reading long lists. However, it is different from how most environment diagrams are drawn in CS 61A. In addition, the inline mode does not display the forced value of `Promise`s, unlike the box-and-pointer mode.
 
