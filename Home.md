@@ -1,0 +1,13 @@
+Welcome to the scheme_interpreter_personal wiki!
+
+### User Guide
+* Running programs
+* Environment diagrams
+* Debugging programs
+* Auto-formatting
+* Running OKPy tests
+* Builtin documentation
+* Differences from reference interpreter
+
+### Developer Guide
+todo
