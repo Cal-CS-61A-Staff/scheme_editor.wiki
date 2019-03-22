@@ -1,6 +1,7 @@
 Welcome to the scheme_interpreter_personal wiki!
 
 ### User Guide
+* [[Overview|Overview]]
 * [[Starting the editor|Starting-the-Editor]]
 * [[Running programs|Running-Programs]]
 * [[Environment diagrams|Environment-Diagrams]]
