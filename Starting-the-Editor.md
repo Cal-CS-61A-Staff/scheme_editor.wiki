@@ -6,7 +6,7 @@ The editor lives in a single folder `editor`, in the same directory as the `.scm
 working-directory
 │   ok
 |   scheme
-│   ok.config
+│   config.ok
 |   file1.scm
 |   file2.scm
 └───editor   
@@ -17,7 +17,7 @@ working-directory
 TL; DR: `editor [-h] [-f [FILES [FILES ...]]] [-nb] [-p PORT]`
 
 The editor supports the following arguments:
- - `-f` / `--files` accepts a (potentially empty) list of files that will be "testable". If no files are passed in, the editor will look for a `.config` file to determine which files to test. If no or multiple `.config` files are present, and the `--files` argument is not present, the editor will throw an error. If okpy integration is not desired, we can run `python ok --files`, which will work even when `ok` is not present in the working directory.
+ - `-f` / `--files` accepts a (potentially empty) list of files that will be "testable". If no files are passed in, the editor will look for a `.ok` file to determine which files to test. If no or multiple `.ok` files are present, and the `--files` argument is not present, the editor will throw an error. If okpy integration is not desired, we can run `python ok --files`, which will work even when `ok` is not present in the working directory.
 
 - `-nb` / `--nobrowser` prevents the editor from launching a new browser window for the editor when `python editor` is run. 
 
