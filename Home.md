@@ -2,7 +2,7 @@ Welcome to the scheme_interpreter_personal wiki!
 
 ### User Guide
 * [[Starting the editor|Starting-the-Editor]]
-* Running programs
+* [[Running programs|Running-Programs]]
 * Environment diagrams
 * Debugging programs
 * Auto-formatting
