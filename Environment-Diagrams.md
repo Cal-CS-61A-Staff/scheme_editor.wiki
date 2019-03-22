@@ -13,6 +13,6 @@ The environment diagram toolbar has a number of buttons - from left to right, th
 ### Visualization Modes
 Environment diagrams can be displayed in two modes: inline, and box-and-pointer. A new environment diagram defaults to inline mode, but the toggle button in the toolbar can be used to switch between the two modes.
 
-The inline mode displays the reprstring of each object adjacent to its binding in its frame. This way is similar to how most real debuggers work, due to its additional clarity in reading long lists. However, it is different from how most environment diagrams are drawn in CS 61A. In addition, the inline mode does not display the forced value of `Promise`s, unlike the box-and-pointer mode.
+The inline mode displays a string representation of each object adjacent to its binding in its frame. This way is similar to how most real debuggers work, due to its additional clarity in reading long lists. However, it is different from how most environment diagrams are drawn in CS 61A. In addition, the inline mode does not display the forced value of `Promise`s, unlike the box-and-pointer mode.
 
 The box-and-pointer mode replicates the behavior of Python Tutor and <scheme.cs61a.org>, and draws objects on the heap using standard box and pointer notation. It can be zoomed and scrolled using the mouse for better clarity. Unlike Python Tutor, however, objects drawn on the heap may move around slightly as we step through programs, which may be a slight source of confusion.
