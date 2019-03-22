@@ -1,6 +1,7 @@
 Welcome to the scheme_interpreter_personal wiki!
 
 ### User Guide
+* Starting the interpreter
 * Running programs
 * Environment diagrams
 * Debugging programs
